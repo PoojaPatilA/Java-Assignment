@@ -31,12 +31,7 @@ public abstract class Employee {
 	}
 		
 	
-	public void searchEmployee(int employeeID) {
-		this.employeeID=employeeID;
-		
-		
-		
-	}
+	
 		
 	
 	
